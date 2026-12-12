@@ -1,0 +1,11 @@
+Turn the cat in these photos into a cute, detailed pixel-art character. Match this exact cat: fur length, colours, markings, eye colour, nose, paws and tail. Soft, friendly face.
+
+Make ONE portrait sprite sheet with exactly 4 columns and 5 rows: 20 full-body poses of the same cat, at the same size and with the same lighting. Leave clear empty space between poses so that nothing touches.
+
+Row 1: walk cycle, side view, facing RIGHT.
+Row 2: run cycle, side view, facing RIGHT. The first pose is a full stretched-out leap.
+Row 3: sitting, facing slightly right: looking ahead, tail flick, eyes closed (blink), tongue slightly out.
+Row 4: sitting happily with eyes closed and one front paw raised.
+Row 5: curled up asleep, breathing gently.
+
+Background: one solid flat magenta, #FF00FF. No text, labels, grid lines, shadows, borders or scenery.
